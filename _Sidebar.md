@@ -1,1 +1,1 @@
-Link Home
+[Link to Home](Home)
